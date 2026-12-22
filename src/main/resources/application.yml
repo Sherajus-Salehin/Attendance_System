@@ -1,0 +1,4 @@
+attendance:
+  office-start-time: ${OFFICE_START_TIME:09:00}
+  report-cron: ${REPORT_CRON:0 30 18 * * *}
+  time-zone: ${APP_TIME_ZONE:Asia/Dhaka}
