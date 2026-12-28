@@ -18,6 +18,7 @@ import java.sql.Timestamp;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
+
 public class logData {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)

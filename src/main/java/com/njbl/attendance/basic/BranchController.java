@@ -9,6 +9,11 @@ import java.util.List;
 @RequestMapping("/api/branches")
 public class BranchController {
     private final BranchRegistry registry;
-    public BranchController(BranchRegistry registry) { this.registry = registry; }
-    @GetMapping public List<BranchRegistry.BranchInfo> list() { return registry.list(); }
+    public BranchController(BranchRegistry registry) {
+        this.registry = registry;
+    }
+    @GetMapping
+    public List<BranchRegistry.BranchInfo> list() {
+        return registry.list();
+    }
 }
